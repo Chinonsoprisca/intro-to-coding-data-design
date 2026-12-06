@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+  color: #222;
+}
+
+section {
+  border-top: 1px solid #ddd;
+  padding: 10px 0 20px;
+}
+
+/* Python on the left, JavaScript on the right. On a phone they stack. */
+.pair {
+  display: flex;
+  flex-direction: column;
+}
+
+pre {
+  padding: 10px;
+  border-radius: 6px;
+  overflow-x: auto;
+}
+
+.python {
+  background-color: #eef4fb;
+  border-left: 5px solid #3776ab;
+}
+
+.js {
+  background-color: #fffbe6;
+  border-left: 5px solid #e0b400;
+}
+
+h3 {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.tip {
+  font-style: italic;
+}
+
+button {
+  padding: 6px 16px;
+  background-color: #e0b400;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.output {
+  background-color: #f2f2f2;
+  min-height: 20px;
+}
+
+@media screen and (min-width: 700px) {
+  .pair {
+    flex-direction: row;
+  }
+
+  .code {
+    width: 50%;
+    margin-right: 10px;
+  }
+}

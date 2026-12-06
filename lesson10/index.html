@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Python vs JavaScript - ReDI School</title>
+
+    <!-- normalize.css smooths out default styling differences between browsers.
+       https://github.com/necolas/normalize.css
+       integrity= is a SHA-384 hash of the file; the browser refuses to use
+       the file if the bytes do not match. crossorigin="anonymous" is required
+       for the browser to perform that check on a cross-origin response.
+       Best practice for any third-party asset loaded from a CDN. -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/normalize.css@8.0.1/normalize.css"
+      integrity="sha384-M86HUGbBFILBBZ9ykMAbT3nVb0+2C7yZlF8X2CiKNpDOQjKroMJqIeGZ/Le8N2Qp"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>Python vs JavaScript</h1>
+    <p>You already know Python. Most of it works the same way in JavaScript, with different spelling. Click Run to try the JavaScript.</p>
+
+    <section>
+      <h2>1. Print</h2>
+      <div class="pair">
+        <div class="code">
+          <h3>Python</h3>
+          <pre class="python">print("Hello ReDI!")</pre>
+        </div>
+        <div class="code">
+          <h3>JavaScript</h3>
+          <pre class="js">console.log("Hello ReDI!");</pre>
+        </div>
+      </div>
+      <button type="button" id="run-print">Run</button>
+      <pre class="output" id="out-print"></pre>
+    </section>
+
+    <section>
+      <h2>2. Variables</h2>
+      <div class="pair">
+        <div class="code">
+          <h3>Python</h3>
+          <pre class="python">city = "Munich"
+students = 10
+city = "Berlin"
+print(city, students)</pre>
+        </div>
+        <div class="code">
+          <h3>JavaScript</h3>
+          <pre class="js">let city = "Munich";
+const students = 10;
+city = "Berlin";
+console.log(city + " " + students);</pre>
+        </div>
+      </div>
+      <p class="tip">let can change later, const can't.</p>
+      <button type="button" id="run-variables">Run</button>
+      <pre class="output" id="out-variables"></pre>
+    </section>
+
+    <section>
+      <h2>3. Strings</h2>
+      <div class="pair">
+        <div class="code">
+          <h3>Python</h3>
+          <pre class="python">name = "Amina"
+greeting = "Hi " + name + ", welcome to ReDI!"
+print(greeting)</pre>
+        </div>
+        <div class="code">
+          <h3>JavaScript</h3>
+          <pre class="js">const name = "Amina";
+const greeting = "Hi " + name + ", welcome to ReDI!";
+console.log(greeting);</pre>
+        </div>
+      </div>
+      <button type="button" id="run-strings">Run</button>
+      <pre class="output" id="out-strings"></pre>
+    </section>
+
+    <section>
+      <h2>4. Lists and arrays</h2>
+      <div class="pair">
+        <div class="code">
+          <h3>Python</h3>
+          <pre class="python">fruits = ["apple", "banana"]
+fruits.append("mango")
+print(fruits)
+print(len(fruits))
+print(fruits[0])</pre>
+        </div>
+        <div class="code">
+          <h3>JavaScript</h3>
+          <pre class="js">const fruits = ["apple", "banana"];
+fruits.push("mango");
+console.log(fruits);
+console.log(fruits.length);
+console.log(fruits[0]);</pre>
+        </div>
+      </div>
+      <button type="button" id="run-arrays">Run</button>
+      <pre class="output" id="out-arrays"></pre>
+    </section>
+
+    <section>
+      <h2>5. Dictionaries and objects</h2>
+      <div class="pair">
+        <div class="code">
+          <h3>Python</h3>
+          <pre class="python">student = {"name": "Amina", "city": "Munich"}
+student["city"] = "Berlin"
+print(student["name"] + " lives in " + student["city"])</pre>
+        </div>
+        <div class="code">
+          <h3>JavaScript</h3>
+          <pre class="js">const student = { name: "Amina", city: "Munich" };
+student.city = "Berlin";
+console.log(student.name + " lives in " + student.city);</pre>
+        </div>
+      </div>
+      <button type="button" id="run-objects">Run</button>
+      <pre class="output" id="out-objects"></pre>
+    </section>
+
+    <section>
+      <h2>6. If / else</h2>
+      <div class="pair">
+        <div class="code">
+          <h3>Python</h3>
+          <pre class="python">temperature = 8
+if temperature &lt; 0:
+    advice = "Freezing, stay inside"
+elif temperature &lt; 15:
+    advice = "Take a jacket"
+else:
+    advice = "T-shirt weather"
+print(advice)</pre>
+        </div>
+        <div class="code">
+          <h3>JavaScript</h3>
+          <pre class="js">const temperature = 8;
+let advice;
+if (temperature &lt; 0) {
+  advice = "Freezing, stay inside";
+} else if (temperature &lt; 15) {
+  advice = "Take a jacket";
+} else {
+  advice = "T-shirt weather";
+}
+console.log(advice);</pre>
+        </div>
+      </div>
+      <p class="tip">Python uses indentation, JavaScript uses { } and ( ).</p>
+      <button type="button" id="run-if">Run</button>
+      <pre class="output" id="out-if"></pre>
+    </section>
+
+    <section>
+      <h2>7. For loop</h2>
+      <div class="pair">
+        <div class="code">
+          <h3>Python</h3>
+          <pre class="python">fruits = ["apple", "banana", "mango"]
+for i in range(len(fruits)):
+    print("I love " + fruits[i])</pre>
+        </div>
+        <div class="code">
+          <h3>JavaScript</h3>
+          <pre class="js">const fruits = ["apple", "banana", "mango"];
+for (let i = 0; i &lt; fruits.length; i++) {
+  console.log("I love " + fruits[i]);
+}</pre>
+        </div>
+      </div>
+      <button type="button" id="run-for">Run</button>
+      <pre class="output" id="out-for"></pre>
+    </section>
+
+    <section>
+      <h2>8. While loop</h2>
+      <div class="pair">
+        <div class="code">
+          <h3>Python</h3>
+          <pre class="python">count = 3
+while count &gt; 0:
+    print(count)
+    count = count - 1
+print("Go!")</pre>
+        </div>
+        <div class="code">
+          <h3>JavaScript</h3>
+          <pre class="js">let count = 3;
+while (count &gt; 0) {
+  console.log(count);
+  count = count - 1;
+}
+console.log("Go!");</pre>
+        </div>
+      </div>
+      <button type="button" id="run-while">Run</button>
+      <pre class="output" id="out-while"></pre>
+    </section>
+
+    <section>
+      <h2>9. Functions</h2>
+      <div class="pair">
+        <div class="code">
+          <h3>Python</h3>
+          <pre class="python">def average(a, b, c):
+    return (a + b + c) / 3
+
+print(average(4, 8, 6))</pre>
+        </div>
+        <div class="code">
+          <h3>JavaScript</h3>
+          <pre class="js">function average(a, b, c) {
+  return (a + b + c) / 3;
+}
+
+console.log(average(4, 8, 6));</pre>
+        </div>
+      </div>
+      <button type="button" id="run-functions">Run</button>
+      <pre class="output" id="out-functions"></pre>
+    </section>
+
+    <section>
+      <h2>10. True, false and comparing</h2>
+      <div class="pair">
+        <div class="code">
+          <h3>Python</h3>
+          <pre class="python">age = 20
+has_ticket = True
+print(age &gt;= 18 and has_ticket)
+print(5 == "5")
+print(not has_ticket)</pre>
+        </div>
+        <div class="code">
+          <h3>JavaScript</h3>
+          <pre class="js">const age = 20;
+const hasTicket = true;
+console.log(age &gt;= 18 &amp;&amp; hasTicket);
+console.log(5 === "5");
+console.log(!hasTicket);</pre>
+        </div>
+      </div>
+      <p class="tip">True becomes true, and becomes &amp;&amp;, not becomes !. Use === to compare.</p>
+      <button type="button" id="run-booleans">Run</button>
+      <pre class="output" id="out-booleans"></pre>
+    </section>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

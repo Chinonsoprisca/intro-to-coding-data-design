@@ -18,7 +18,7 @@
     padding-top: .67rem;
 }
 
-h1 {
+.home2>h1 {
     font-size: 90px;
     color: #F9FAFB;
 }
@@ -86,28 +86,41 @@ h4 {
 }
 
 .men>a>div {
-    background-image: url(./images/men1.jpg);
+    background-image: url(./images/men/men1.jpg);
     background-position: center center;
     background-size: contain;
 }
 
 .women>a>div {
-    background-image: url(./images/women8.jpg);
+    background-image: url(./images/women/women8.jpg);
     background-position: center center;
     background-size: contain;
 }
 
 .children>a>div {
-    background-image: url(./images/children4.jpg);
+    background-image: url(./images/children/children4.jpg);
     background-position: center center;
     background-size: contain;
 }
 
 .family>a>div {
-    background-image: url(./images/family1.jpg);
+    background-image: url(./images/family/family1.jpg);
     background-position: center center;
     background-size: contain;
 }
+
+.hoodie>a>div {
+    background-image: url(./images/hoodie/hoodie6.jpg);
+    background-position: center center;
+    background-size: contain;
+}
+
+.fabric>a>div {
+    background-image: url(./images/fabric/fabricBackground.jpg);
+    background-position: center center;
+    background-size: contain;
+}
+
 
 .contact {
     display: flex;

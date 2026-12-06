@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Complaints Solution - ReDI School</title>
+
+  <!-- normalize.css makes default styles look the same across browsers.
+      Very popular - to use it, uncomment the line below. -->
+  <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/normalize.css@8.0.1/normalize.min.css"> -->
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- SOLUTION: every fix is marked with a "FIX" comment.
+    Complaint 1 is fixed here in index.html, complaints 2 to 5 in style.css. -->
+
+<body>
+
+  <!-- NAVIGATION: the logo on one side, the links on the other side -->
+  <nav>
+    <a href="#home" class="nav-logo">Luminary</a>
+    <div class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- CONTACT SECTION: 2 columns on desktop (info + form), 1 column on smaller screens -->
+  <section id="contact" class="contact-section">
+
+    <!-- Left column: heading and phone number -->
+    <div class="contact-info">
+      <!-- FIX 1: the heading text the customer asked for -->
+      <h2 class="contact-title">Let's create something together.</h2>
+
+      <div class="contact-detail">
+        <h3>Phone</h3>
+        <p>+1 (212) 555 0194</p>
+      </div>
+    </div>
+
+    <!-- Right column: the form.
+        Each .form-group holds one label + one field, stacked on top of each other. -->
+    <form class="contact-form">
+
+      <div class="form-group">
+        <label for="user-name">Full Name</label>
+        <input type="text" id="user-name" name="user-name" placeholder="Jane Smith" required>
+      </div>
+
+      <div class="form-group">
+        <label for="user-email">Email Address</label>
+        <input type="email" id="user-email" name="user-email" placeholder="jane@example.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="user-message">Project Brief</label>
+        <textarea id="user-message" name="user-message" rows="5" placeholder="Tell us about your project..."></textarea>
+      </div>
+
+      <button type="submit">Send Message</button>
+    </form>
+
+  </section>
+
+</body>
+
+</html>
